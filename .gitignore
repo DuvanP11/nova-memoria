@@ -1,0 +1,28 @@
+# ── Estado local de Obsidian ──────────────────────────────────────────
+# Cambia cada vez que mueves un panel y es distinto en cada equipo: sin esto,
+# cada sincronización traería conflictos en un archivo que no le importa a
+# nadie. Los ajustes de verdad (app, appearance, plugins) SÍ se sincronizan.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# ── Basura del sistema ────────────────────────────────────────────────
+.DS_Store
+.trash/
+
+# ── Datos internos del trabajo: NO salen de este equipo ───────────────
+# Nova los sigue usando con normalidad en local; simplemente no se suben.
+# Si añades una nota nueva con datos de la empresa, AÑÁDELA AQUÍ A MANO:
+# esto son patrones, no detecta contenido sensible por sí solo.
+Nova/Proyectos/monitoring-*.md
+Nova/Proyectos/tech-stack.md
+
+# El índice se genera solo e incluye un resumen de cada nota, incluidas las
+# de arriba. Excluirlo entero es más seguro que intentar filtrarlo, y no se
+# pierde nada: se regenera en cada equipo la primera vez que Nova escribe.
+Nova/MEMORY.md
+
+# ── Temporales de Nova ────────────────────────────────────────────────
+# Escritura atómica: la nota se escribe en .md.tmp y se renombra encima. Un
+# .tmp suelto significa que algo se cortó a medias; no es un recuerdo.
+*.md.tmp
