@@ -5,4 +5,4 @@ actualizado: 2026-08-11
 prioridad: normal
 ---
 
-finalizado - no es útil
+finalizado - no es útil - no nombrar más

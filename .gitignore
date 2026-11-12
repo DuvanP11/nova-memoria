@@ -26,3 +26,8 @@ Nova/MEMORY.md
 # Escritura atómica: la nota se escribe en .md.tmp y se renombra encima. Un
 # .tmp suelto significa que algo se cortó a medias; no es un recuerdo.
 *.md.tmp
+
+# ── Cerebro de OpenCode ──
+# La memoria de OpenCode no sale de este equipo por defecto.
+# Para sincronizarla, borra esta línea o ejecuta el exportador con --sync.
+OpenCode/
